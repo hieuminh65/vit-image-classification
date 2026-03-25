@@ -1,0 +1,18 @@
+{
+  "vit": {
+    "metrics": {
+      "accuracy": 85.43,
+      "f1_score": 85.37,
+      "roc_auc": 98.03
+    },
+    "best_val_acc": 85.43
+  },
+  "hybrid": {
+    "metrics": {
+      "accuracy": 88.35,
+      "f1_score": 88.34,
+      "roc_auc": 97.81
+    },
+    "best_val_acc": 88.35
+  }
+}
