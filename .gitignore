@@ -205,3 +205,11 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Project-specific
+data/cifar10/
+results/checkpoints/*.pth
+*.log
+nohup.out
+smoke_test.log
+training_full.log
